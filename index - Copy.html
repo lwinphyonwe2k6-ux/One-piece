@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Straw Hat RPG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="rpg-container">
+        <h1 class="main-title">STRAW HAT RPG</h1>
+
+        <div class="display-box">
+            <div class="char-visual">
+                <img src="luffy.jpg" id="main-img" alt="Character">
+            </div>
+            
+            <div class="stats-box">
+                <h2 id="char-name">LUFFY</h2>
+                <p id="char-desc">The Captain of the Straw Hat Pirates.</p>
+                <div class="stat-row">HP <div class="bar-bg"><div id="hp-bar" style="width: 95%"></div></div></div>
+                <div class="stat-row">ATK <div class="bar-bg"><div id="atk-bar" style="width: 98%"></div></div></div>
+                <p>BOUNTY: <span id="bounty-val">3,000,000,000</span></p>
+            </div>
+        </div>
+
+        <div class="selection-grid">
+            <button onclick="selectHero('Luffy')" class="rpg-btn">LUFFY</button>
+            <button onclick="selectHero('Zoro')" class="rpg-btn">ZORO</button>
+            <button onclick="selectHero('Nami')" class="rpg-btn">NAMI</button>
+            <button onclick="selectHero('Usopp')" class="rpg-btn">USOPP</button>
+            <button onclick="selectHero('Sanji')" class="rpg-btn">SANJI</button>
+            <button onclick="selectHero('Chopper')" class="rpg-btn">CHOPPER</button>
+            <button onclick="selectHero('Robin')" class="rpg-btn">ROBIN</button>
+            <button onclick="selectHero('Franky')" class="rpg-btn">FRANKY</button>
+            <button onclick="selectHero('Brook')" class="rpg-btn">BROOK</button>
+            <button onclick="selectHero('Jinbe')" class="rpg-btn">JINBE</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
